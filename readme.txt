@@ -1,4 +1,4 @@
---Readme document for Dragan Kupenov, dkupenov@uci.edu--
+--Readme document--
 
 1. How many assignment points do you believe you completed (replace the *'s with your numbers)?
 
